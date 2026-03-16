@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Portal de Noticias</title>
+
+<link rel="stylesheet" href="estilos.css">
+
+<script>
+function cargarPagina(pagina){
+fetch(pagina)
+.then(respuesta => respuesta.text())
+.then(datos =>{
+document.getElementById("contenido").innerHTML = datos;
+});
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>RADAR INFORMATIVO</h1>
+</header>
+
+<nav>
+
+<a href="#" onclick="cargarPagina('inicio.html')">INICIO</a>
+<a href="#" onclick="cargarPagina('nacionales.html')">NACIONALES</a>
+<a href="#" onclick="cargarPagina('deportes.html')">DEPORTES</a>
+<a href="#" onclick="cargarPagina('espectaculos.html')">ESPECTÁCULOS</a>
+<a href="#" onclick="cargarPagina('cultura.html')">CULTURA</a>
+<a href="#" onclick="cargarPagina('contacto.html')">CONTACTO</a>
+
+</nav>
+
+<div id="contenido">
+
+<h2>Noticias Relevantes</h2>
+<br>
+<div class="slider">
+<div class="slides">
+
+<img src="img noticia destacada/img 1.jpg">
+<img src="img noticia destacada/img 2.jpg">
+<img src="img noticia destacada/img 3.jpg">
+</div>
+</div>
+</div>
+<footer>
+<p>Portal de Noticias © 2026</p>
+</footer>
+
+</body>
+</html>
